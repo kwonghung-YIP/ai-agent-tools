@@ -55,3 +55,4 @@
 - [vLLM](https://vllm.ai/)
 - [llama.cpp](https://llama.app/)
 - [OpenRouter](https://openrouter.ai/)
+- [Bitfrost - LLM Gateway](https://www.getmaxim.ai/)
